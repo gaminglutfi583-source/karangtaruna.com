@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Karang Taruna Muda Berkarya</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ==================== LOADING SCREEN ==================== -->
+    <div id="loading-screen">
+        <div class="logo-loader">
+            <svg viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" fill="none" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+        <p class="loading-text">Memuat...</p>
+    </div>
+
+    <!-- ==================== TOAST CONTAINER ==================== -->
+    <div class="toast-container" id="toastContainer"></div>
+
+    <!-- ==================== MAIN CONTENT WRAPPER ==================== -->
+    <div id="main-content">
+        <!-- NAVBAR -->
+        <nav class="navbar" id="navbar">
+            <div class="nav-logo">
+                <span class="logo-dot"></span> KTMuda
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home" class="active">Beranda</a></li>
+                <li><a href="#tentang">Tentang</a></li>
+                <li><a href="#kegiatan">Kegiatan</a></li>
+                <li><a href="#galeri">Galeri</a></li>
+                <li><a href="#kontak">Kontak</a></li>
+                <li><a href="#kontak" class="nav-cta">Gabung</a></li>
+            </ul>
+        </nav>
+
+        <!-- HERO -->
+        <section class="hero" id="home">
+            <div class="hero-bg"></div>
+            <div class="hero-bg-overlay"></div>
+            <div class="hero-content">
+                <div class="hero-badge">✨ Karang Taruna Muda Berkarya</div>
+                <h1>Bersama <span>Membangun</span> Generasi Muda</h1>
+                <p>Wadah pemuda-pemudi kreatif yang siap berkontribusi untuk kemajuan desa melalui kegiatan sosial, olahraga, seni budaya, dan pengembangan diri.</p>
+                <div class="hero-buttons">
+                    <a href="#kontak" class="btn btn-primary">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M16 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="8.5" cy="7" r="4"/><line x1="20" y1="8" x2="20" y2="14"/><line x1="23" y1="11" x2="17" y2="11"/></svg>
+                        Gabung Sekarang
+                    </a>
+                    <a href="#kegiatan" class="btn btn-outline">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+                        Lihat Kegiatan
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- HIGHLIGHT CARDS -->
+        <div class="highlight-cards reveal">
+            <div class="highlight-card">
+                <div class="card-icon blue">🤝</div>
+                <div>
+                    <h4>Gotong Royong Rutin</h4>
+                    <p>Setiap minggu kami mengadakan kerja bakti membersihkan lingkungan desa bersama warga.</p>
+                </div>
+            </div>
+            <div class="highlight-card">
+                <div class="card-icon green">🏆</div>
+                <div>
+                    <h4>Turnamen Olahraga</h4>
+                    <p>Futsal, voli, dan bulu tangkis antar-RT yang mempererat silaturahmi pemuda.</p>
+                </div>
+            </div>
+            <div class="highlight-card">
+                <div class="card-icon orange">🎨</div>
+                <div>
+                    <h4>Festival Seni Budaya</h4>
+                    <p>Pagelaran seni tahunan menampilkan bakat lokal: tari, musik, dan teater.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- STATS -->
+        <div class="stats-row reveal">
+            <div class="stat-item">
+                <div class="stat-number" data-count="150">0</div>
+                <div class="stat-label">Anggota Aktif</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number" data-count="48">0</div>
+                <div class="stat-label">Event Terselenggara</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number" data-count="12">0</div>
+                <div class="stat-label">Penghargaan</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number" data-count="5">0</div>
+                <div class="stat-label">Tahun Berkarya</div>
+            </div>
+        </div>
+
+        <!-- TENTANG KAMI -->
+        <section class="section" id="tentang">
+            <div class="section-header reveal">
+                <span class="section-badge">Tentang Kami</span>
+                <h2>Mengenal Karang Taruna</h2>
+                <p>Organisasi kepemudaan yang menjadi wadah pengembangan potensi generasi muda.</p>
+            </div>
+            <div class="about-content reveal">
+                <div class="about-text">
+                    <h3>Sejarah Singkat</h3>
+                    <p>Karang Taruna Muda Berkarya didirikan pada tahun 2019 oleh sekelompok pemuda desa yang memiliki semangat tinggi untuk memajukan lingkungan. Berawal dari kegiatan kecil seperti kerja bakti dan pengajian rutin, kini kami telah berkembang menjadi organisasi dengan lebih dari 150 anggota aktif.</p>
+                    <p>Kami percaya bahwa pemuda adalah motor penggerak perubahan. Dengan semangat gotong royong dan inovasi, Karang Taruna hadir sebagai ruang bagi generasi muda untuk belajar, berkarya, dan berkontribusi nyata.</p>
+                </div>
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1577495508048-b635879837f1?w=600&q=80" alt="Kegiatan Karang Taruna" loading="lazy">
+                </div>
+            </div>
+            <div class="vm-cards reveal" style="margin-top: 40px;">
+                <div class="vm-card">
+                    <div class="vm-icon">🎯</div>
+                    <h4>Visi</h4>
+                    <p>Menjadi organisasi kepemudaan unggulan yang melahirkan generasi muda berkarakter, kreatif, dan peduli terhadap lingkungan sosial.</p>
+                </div>
+                <div class="vm-card">
+                    <div class="vm-icon">🚀</div>
+                    <h4>Misi</h4>
+                    <p>Mengembangkan potensi pemuda melalui program pendidikan, pelatihan keterampilan, kegiatan sosial kemasyarakatan, dan pelestarian seni budaya lokal.</p>
+                </div>
+            </div>
+            <div class="section-header reveal" style="margin-top: 48px; margin-bottom: 24px;">
+                <span class="section-badge">Struktur</span>
+                <h2>Struktur Organisasi</h2>
+            </div>
+            <div class="struktur-grid reveal">
+                <div class="struktur-card">
+                    <img class="avatar" src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=200&q=80" alt="Ketua" loading="lazy">
+                    <div class="name">Andi Pratama</div>
+                    <div class="role">Ketua</div>
+                </div>
+                <div class="struktur-card">
+                    <img class="avatar" src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=200&q=80" alt="Wakil" loading="lazy">
+                    <div class="name">Siti Nurhaliza</div>
+                    <div class="role">Wakil Ketua</div>
+                </div>
+                <div class="struktur-card">
+                    <img class="avatar" src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=200&q=80" alt="Sekretaris" loading="lazy">
+                    <div class="name">Budi Santoso</div>
+                    <div class="role">Sekretaris</div>
+                </div>
+                <div class="struktur-card">
+                    <img class="avatar" src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=200&q=80" alt="Bendahara" loading="lazy">
+                    <div class="name">Rina Anggraini</div>
+                    <div class="role">Bendahara</div>
+                </div>
+                <div class="struktur-card">
+                    <img class="avatar" src="https://images.unsplash.com/photo-1560250097-0b93528c311a?w=200&q=80" alt="Humas" loading="lazy">
+                    <div class="name">Dimas Ardiansyah</div>
+                    <div class="role">Humas</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- KEGIATAN -->
+        <section class="section" id="kegiatan">
+            <div class="section-header reveal">
+                <span class="section-badge">Kegiatan</span>
+                <h2>Event & Kegiatan</h2>
+                <p>Ikuti berbagai kegiatan seru dan bermanfaat bersama Karang Taruna.</p>
+            </div>
+            <div class="event-grid reveal">
+                <div class="event-card" data-event-id="kerja-bakti">
+                    <img src="https://images.unsplash.com/photo-1558618666-fcd25c85f82e?w=600&q=80" alt="Kerja Bakti" loading="lazy">
+                    <div class="event-body">
+                        <span class="event-date">📅 15 Juni 2025</span>
+                        <h4>Kerja Bakti Akbar</h4>
+                        <span class="event-status upcoming">Akan Datang</span>
+                    </div>
+                </div>
+                <div class="event-card" data-event-id="turnamen-futsal">
+                    <img src="https://images.unsplash.com/photo-1579952363873-27f3bade9f55?w=600&q=80" alt="Futsal" loading="lazy">
+                    <div class="event-body">
+                        <span class="event-date">📅 22 Juni 2025</span>
+                        <h4>Turnamen Futsal Antar-RT</h4>
+                        <span class="event-status upcoming">Akan Datang</span>
+                    </div>
+                </div>
+                <div class="event-card" data-event-id="festival-seni">
+                    <img src="https://images.unsplash.com/photo-1514525253161-7a46d19cd819?w=600&q=80" alt="Festival Seni" loading="lazy">
+                    <div class="event-body">
+                        <span class="event-date">📅 10 Mei 2025</span>
+                        <h4>Festival Seni Budaya</h4>
+                        <span class="event-status done">Selesai</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- GALERI -->
+        <section class="section" id="galeri">
+            <div class="section-header reveal">
+                <span class="section-badge">Galeri</span>
+                <h2>Dokumentasi Kegiatan</h2>
+                <p>Momen kebersamaan yang tak terlupakan.</p>
+            </div>
+            <div class="gallery-masonry reveal" id="galleryMasonry">
+                <div class="gallery-item"><img src="https://images.unsplash.com/photo-1559027615-cd4628902d4a?w=500&q=80" alt="Kegiatan 1" loading="lazy"></div>
+                <div class="gallery-item"><img src="https://images.unsplash.com/photo-1577495508048-b635879837f1?w=500&q=80" alt="Kegiatan 2" loading="lazy"></div>
+                <div class="gallery-item"><img src="https://images.unsplash.com/photo-1531482615713-2afd69097998?w=500&q=80" alt="Kegiatan 3" loading="lazy"></div>
+                <div class="gallery-item"><img src="https://images.unsplash.com/photo-1544027993-37dbfe43562a?w=500&q=80" alt="Kegiatan 4" loading="lazy"></div>
+                <div class="gallery-item"><img src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?w=500&q=80" alt="Kegiatan 5" loading="lazy"></div>
+                <div class="gallery-item"><img src="https://images.unsplash.com/photo-1511632765486-a01980e01a18?w=500&q=80" alt="Kegiatan 6" loading="lazy"></div>
+            </div>
+        </section>
+
+        <!-- Lightbox -->
+        <div class="lightbox" id="lightbox">
+            <div class="lightbox-close" id="lightboxClose">✕</div>
+            <img src="" alt="Lightbox Preview" id="lightboxImg">
+        </div>
+
+        <!-- KONTAK -->
+        <section class="section" id="kontak">
+            <div class="section-header reveal">
+                <span class="section-badge">Kontak</span>
+                <h2>Hubungi Kami</h2>
+                <p>Punya pertanyaan atau ingin bergabung? Kirim pesan sekarang.</p>
+            </div>
+            <div class="contact-wrapper reveal">
+                <form class="contact-form" id="contactForm" onsubmit="return false;">
+                    <input type="text" placeholder="Nama Lengkap" required aria-label="Nama Lengkap">
+                    <input type="text" placeholder="Nomor WhatsApp / Email" required aria-label="Kontak">
+                    <textarea placeholder="Tulis pesan Anda di sini..." required aria-label="Pesan"></textarea>
+                    <button type="submit" class="btn-submit">Kirim Pesan ✉️</button>
+                </form>
+                <div class="map-container">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3965.123456789!2d106.8!3d-6.2!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNsKwMTInMDAuMCJTIDEwNsKwNDgnMDAuMCJF!5e0!3m2!1sid!2sid!4v1690000000000" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Lokasi Karang Taruna"></iframe>
+                </div>
+            </div>
+        </section>
+
+        <footer class="footer reveal">
+            <p>© 2025 Karang Taruna Muda Berkarya. Dibuat dengan ❤️ untuk kemajuan desa.</p>
+        </footer>
+    </div>
+
+    <!-- ==================== EVENT DETAIL PAGE (HIDDEN BY DEFAULT) ==================== -->
+    <div id="event-detail-page">
+        <div class="event-detail-container" id="eventDetailContainer">
+            <!-- Back button -->
+            <div class="event-detail-back" id="eventBackBtn">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+                Kembali ke Kegiatan
+            </div>
+            <!-- Hero image -->
+            <div class="event-detail-hero" id="eventHero">
+                <img id="eventHeroImg" src="" alt="Event Hero">
+            </div>
+            <!-- Info + Gallery -->
+            <div class="event-detail-info">
+                <div class="event-detail-text">
+                    <h1 id="eventTitle">Judul Event</h1>
+                    <div class="event-detail-meta" id="eventMeta"></div>
+                    <div class="event-detail-desc glass-card" id="eventDesc">
+                        <p>Deskripsi kegiatan akan tampil di sini.</p>
+                    </div>
+                </div>
+                <div class="event-detail-gallery" id="eventGallery"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==================== WHATSAPP FLOATING ==================== -->
+    <a href="https://wa.me/6281234567890?text=Halo%2C%20saya%20ingin%20bergabung%20dengan%20Karang%20Taruna!" target="_blank" rel="noopener" class="wa-float" aria-label="Chat WhatsApp">
+        <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+    </a>
+
+    <!-- ==================== BOTTOM NAV MOBILE ==================== -->
+    <nav class="bottom-nav" id="bottomNav">
+        <a href="#home" class="active" data-section="home">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+            Beranda
+        </a>
+        <a href="#tentang" data-section="tentang">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg>
+            Tentang
+        </a>
+        <a href="#kegiatan" data-section="kegiatan">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+            Kegiatan
+        </a>
+        <a href="#galeri" data-section="galeri">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
+            Galeri
+        </a>
+        <a href="#kontak" data-section="kontak">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"/></svg>
+            Kontak
+        </a>
+    </nav>
+
+    <script src="script.js"></script>
+</body>
+</html>
